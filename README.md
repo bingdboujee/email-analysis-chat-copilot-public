@@ -66,3 +66,21 @@ module.exports = { emailAnalysisChat };
 ## Local Preview
 
 This app is designed to run inside Domo. You can open `index.html` locally to inspect the UI, but Domo-specific calls require the Domo app runtime.
+
+## Portfolio Demo
+
+The `demo/` folder contains a standalone, synthetic-data demo for a personal website or portfolio page. It does not call Domo, Code Engine, or any live dataset.
+
+- Demo page: `demo/index.html`
+- Recording script: `demo/record-demo.js`
+- Generated assets:
+  - `demo/assets/email-chatbot-dashboard-demo.webm`
+  - `demo/assets/email-chatbot-dashboard-demo-poster.png`
+
+To regenerate the recording:
+
+```sh
+NODE_PATH=/path/to/node_modules node demo/record-demo.js
+```
+
+Every campaign name, dashboard card ID, and metric in the demo is fake.

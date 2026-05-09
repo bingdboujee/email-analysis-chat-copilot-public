@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Synthetic-data portfolio demo of an email analytics chatbot dashboard."
+    >
+    <title>Email Analytics Copilot Demo</title>
+    <link rel="stylesheet" href="./demo.css">
+  </head>
+  <body>
+    <main class="demo-shell">
+      <aside class="dashboard-panel" aria-label="Synthetic dashboard evidence">
+        <div class="brand-row">
+          <div class="brand-mark">AI</div>
+          <div>
+            <p>Email Analytics Copilot</p>
+            <span>Portfolio demo</span>
+          </div>
+        </div>
+
+        <section class="privacy-banner" aria-label="Data notice">
+          <strong>Synthetic data only</strong>
+          <span>No customer records, private IDs, or live dashboard data.</span>
+        </section>
+
+        <section class="metric-grid" aria-label="Synthetic metrics">
+          <div class="metric-card">
+            <span>Sends</span>
+            <strong>148.2K</strong>
+            <small>+12.4%</small>
+          </div>
+          <div class="metric-card">
+            <span>Clicks</span>
+            <strong>8,624</strong>
+            <small>+9.1%</small>
+          </div>
+          <div class="metric-card accent">
+            <span>CTR</span>
+            <strong>5.8%</strong>
+            <small>+0.7 pts</small>
+          </div>
+          <div class="metric-card">
+            <span>Unsub</span>
+            <strong>0.18%</strong>
+            <small>-0.03 pts</small>
+          </div>
+        </section>
+
+        <section class="evidence-card">
+          <div class="section-title">
+            <span>Evidence Cards</span>
+            <strong>3 rendered</strong>
+          </div>
+          <ul>
+            <li>
+              <span>Campaign performance</span>
+              <strong>DEMO-CARD-01</strong>
+            </li>
+            <li>
+              <span>Weekly engagement trend</span>
+              <strong>DEMO-CARD-02</strong>
+            </li>
+            <li>
+              <span>Acquisition channel CTR</span>
+              <strong>DEMO-CARD-03</strong>
+            </li>
+          </ul>
+        </section>
+      </aside>
+
+      <section class="chat-panel" aria-label="Chat demo">
+        <header class="chat-header">
+          <div>
+            <p>Q1 2026 demo dataset</p>
+            <h1>Ask, verify, chart, follow up</h1>
+          </div>
+          <div class="status-pill">
+            <span></span>
+            Demo mode
+          </div>
+        </header>
+
+        <section class="chat-log" id="chat-log" aria-live="polite">
+          <article class="message assistant visible">
+            <div class="bubble">
+              Ask about campaign CTR, clicks, channels, weekly trend, or next actions.
+            </div>
+          </article>
+        </section>
+
+        <form class="composer" id="chat-form">
+          <label for="question-input" class="sr-only">Ask a demo question</label>
+          <textarea
+            id="question-input"
+            rows="2"
+            maxlength="280"
+            placeholder="Ask a question about synthetic campaign performance..."
+            required
+          ></textarea>
+          <button type="submit">Send</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="./demo.js"></script>
+  </body>
+</html>
