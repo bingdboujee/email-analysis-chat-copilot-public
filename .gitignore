@@ -1,0 +1,25 @@
+.DS_Store
+.env
+.env.*
+node_modules/
+dist/
+build/
+coverage/
+
+# Keep raw/private data out of GitHub.
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.parquet
+*.jsonl
+data/
+exports/
+output/
+thumbnail.png
+screenshots/
+
+# Local notebooks and caches.
+.ipynb_checkpoints/
+*.ipynb
+__pycache__/

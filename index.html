@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Email Analysis Chat Copilot">
+    <title>Email Analysis Chat Copilot</title>
+    <link rel="stylesheet" href="app.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://unpkg.com/ryuu.js"></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="app-shell">
+      <aside class="sidebar" aria-label="Copilot context">
+        <div>
+          <p class="eyebrow">Domo AI</p>
+          <h1>Email Analysis Chat</h1>
+          <p class="subtitle">Ask, verify, follow up, and turn email performance evidence into charts.</p>
+        </div>
+
+        <section class="source-panel" aria-label="Data source">
+          <h2>Evidence Source</h2>
+          <dl>
+            <div>
+              <dt>DataSet</dt>
+              <dd>Configured email performance dataset</dd>
+            </div>
+            <div>
+              <dt>Rows</dt>
+              <dd>Aggregate card evidence</dd>
+            </div>
+            <div>
+              <dt>Default scope</dt>
+              <dd>Current quarter</dd>
+            </div>
+          </dl>
+        </section>
+
+        <section class="prompt-panel" aria-label="Example prompts">
+          <h2>Try</h2>
+          <button class="prompt-chip" type="button">Which emails had the strongest CTR this quarter?</button>
+          <button class="prompt-chip" type="button">Show CTR by acquisition channel as a chart.</button>
+          <button class="prompt-chip" type="button">What changed in clicks and CTR by week?</button>
+          <button class="prompt-chip" type="button">Which emails have high sends but weak engagement?</button>
+        </section>
+      </aside>
+
+      <section class="chat-workspace" aria-label="Chat workspace">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Email performance</p>
+            <h2>Analysis Copilot</h2>
+          </div>
+          <button id="clear-chat" class="ghost-button" type="button">Clear</button>
+        </header>
+
+        <section id="chat-log" class="chat-log" aria-live="polite"></section>
+
+        <form id="chat-form" class="composer">
+          <label for="question-input" class="sr-only">Ask a question</label>
+          <textarea
+            id="question-input"
+            name="question"
+            rows="2"
+            maxlength="800"
+            placeholder="Ask about CTR, clicks, sends, acquisition channels, trends, or verification..."
+            required
+          ></textarea>
+          <button id="send-button" type="submit">Send</button>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>

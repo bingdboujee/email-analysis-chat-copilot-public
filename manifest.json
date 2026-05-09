@@ -1,0 +1,64 @@
+{
+  "name": "Email Analysis Chat Copilot",
+  "version": "0.0.1",
+  "id": "YOUR_DOMO_APP_DESIGN_ID",
+  "size": {
+    "width": 1,
+    "height": 1
+  },
+  "fullpage": true,
+  "fileName": "manifest.json",
+  "ignore": [
+    "README.md",
+    "codeengine-email-analysis-chat.js"
+  ],
+  "datasetsMapping": [],
+  "packageMapping": [
+    {
+      "alias": "emailAnalysisChat",
+      "packageId": "YOUR_CODE_ENGINE_PACKAGE_ID",
+      "version": "1.0.0",
+      "functionName": "emailAnalysisChat",
+      "parameters": [
+        {
+          "alias": "question",
+          "name": "question",
+          "type": "text",
+          "nullable": false,
+          "isList": false,
+          "children": null
+        },
+        {
+          "alias": "history",
+          "name": "history",
+          "type": "object",
+          "nullable": true,
+          "isList": true,
+          "children": null
+        },
+        {
+          "alias": "options",
+          "name": "options",
+          "type": "object",
+          "nullable": true,
+          "isList": false,
+          "children": null
+        },
+        {
+          "alias": "model",
+          "name": "model",
+          "type": "text",
+          "nullable": true,
+          "isList": false,
+          "children": null
+        }
+      ],
+      "output": {
+        "alias": "response",
+        "name": "response",
+        "type": "object",
+        "children": null
+      }
+    }
+  ]
+}
